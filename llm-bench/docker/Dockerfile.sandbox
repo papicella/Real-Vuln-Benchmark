@@ -1,6 +1,6 @@
 # Sandbox image for LLM security scanner benchmark
 # Provides a minimal environment for static analysis only (no execution)
-FROM python:3.12-slim
+FROM python:3.15.3-slim
 
 # Install basic tools the LLM agent might need for code exploration
 RUN apt-get update && apt-get install -y --no-install-recommends \
